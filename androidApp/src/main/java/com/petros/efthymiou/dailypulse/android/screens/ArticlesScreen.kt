@@ -60,7 +60,7 @@ private fun AppBar(
     onSourcesButtonClick: () -> Unit,
 ) {
     TopAppBar(
-        title = { Text(text = "Articles") },
+        title = { Text(text = "Articles - Arifin") },
         actions = {
             IconButton(onClick = onSourcesButtonClick) {
                 Icon(
