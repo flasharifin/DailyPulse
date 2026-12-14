@@ -67,7 +67,7 @@ struct ArticlesScreen: View {
 
 struct AppBar: View {
     var body: some View {
-        Text("Articles - Arifin")
+        Text("Articles - Arifin - Latihan Kedua")
             .font(.largeTitle)
             .fontWeight(.bold)
     }
